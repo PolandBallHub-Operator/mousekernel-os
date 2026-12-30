@@ -184,3 +184,5 @@ WebCryptoシムで検証している。
 - ネットワークなし（`connect-src 'none'` 前提の設計）
 - `#!/bin/js` はCSPのため無効（上記）
 - マルチタブ同時書き込みは最終書き込み優先（世代番号で検出可能）
+
+https://polandballhub-operator.github.io/mousekernel-os/unionx-upp-onionx-switch.html
